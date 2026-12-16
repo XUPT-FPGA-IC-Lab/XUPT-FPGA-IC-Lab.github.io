@@ -17,9 +17,9 @@ const labSidebar = [
     ]
   },
   {
-    text: '基础训练',
+    text: 'RTL 基础设计',
     items: [
-      { text: '基础电路学习', link: '/labs/basic-circuit' },
+      { text: '基础电路设计', link: '/labs/basic-circuit' },
       { text: '流水灯实验', link: '/labs/led' },
       { text: '数码管驱动与按键消抖', link: '/labs/second-task' }
     ]
@@ -31,19 +31,31 @@ const labSidebar = [
     ]
   },
   {
-    text: '进阶：通信总线与外设',
+    text: '数字系统进阶',
     items: [
-      { text: '串口协议学习与应用', link: '/labs/uart' },
-      { text: 'AXI 握手（Git 协作版）', link: '/labs/axi-handshake' },
-      { text: 'FIFO 与 AXI4-Lite RTL 补全', link: '/labs/axi-handshake-rtl' },
+      { text: 'UART 串口通信', link: '/labs/uart' },
+      { text: '模块间握手与数据传输', link: '/labs/valid-ready' },
+      { text: '同步 FIFO 设计', link: '/labs/sync-fifo' },
+      { text: 'AXI4-Lite 总线设计', link: '/labs/axi-lite' }
+    ]
+  },
+  {
+    text: 'FPGA 专项实践',
+    items: [
       { text: 'VGA 图像显示实验', link: '/labs/vga' }
     ]
   },
   {
-    text: '工具使用',
+    text: '开发工具',
     items: [
       { text: 'Git 基础使用', link: '/labs/tools/git' },
       { text: 'Linux 命令行基础', link: '/labs/tools/linux' }
+    ]
+  },
+  {
+    text: '参考资料',
+    items: [
+      { text: '学习资源与工具', link: '/labs/resources/' }
     ]
   }
 ]

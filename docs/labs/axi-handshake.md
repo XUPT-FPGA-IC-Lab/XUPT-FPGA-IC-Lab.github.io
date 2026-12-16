@@ -61,7 +61,7 @@ FIFO 的两个通道（in/out）和 AXI 的五个通道，都遵循这套握手�
 
 ## Sync FIFO
 
-之前你应该学习过通过调用IP核实现的FIFO求和实验，这次你需要结合valid-ready握手机制，自己用verilog实现一个FIFO模块。
+本实验需要结合 valid-ready 握手机制，使用 Verilog 实现一个同步 FIFO 模块。
 
 参数：数据宽度 32 bit，深度 8。实现一个基于 valid-ready 握手的同步 FIFO。
 

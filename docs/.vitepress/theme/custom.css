@@ -1,26 +1,180 @@
-
-/* 首页 Hero：实验室名称 */
+/* 首屏与任务入口共用一组配色，正文沿用原排版。 */
+:root {
+  --vp-font-family-base: "Noto Sans SC Variable", "Noto Sans CJK SC", "Source Han Sans SC",
+    system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --vp-font-family-mono: "IBM Plex Mono", ui-monospace, "Noto Sans SC Variable",
+    "Noto Sans CJK SC", monospace;
+  --lab-accent: #087e76;
+  --lab-line: #dce7ea;
+  --lab-panel: #f3f8fa;
+  --lab-ink: #142b47;
+  --lab-doc-heading: #17243a;
+  --lab-doc-link: #1856b3;
+  --lab-doc-link-hover: #123d83;
+  --vp-c-brand-1: #08766f;
+  --vp-c-brand-2: #076a64;
+  --vp-c-brand-3: #075e59;
+  --vp-c-brand-soft: #087e761a;
+}
+.dark {
+  --lab-accent: #73e3d3;
+  --lab-line: #2c414f;
+  --lab-panel: #17232d;
+  --lab-ink: #e3eef8;
+  --lab-doc-heading: #f2f6ff;
+  --lab-doc-link: #91bfff;
+  --lab-doc-link-hover: #bddbff;
+  --vp-c-brand-1: #73e3d3;
+  --vp-c-brand-2: #6bd8cb;
+  --vp-c-brand-3: #0a635c;
+  --vp-c-brand-soft: #73e3d326;
+}
 .VPHomeHero .name {
-  font-size: clamp(28px, 3vw, 44px);
-  line-height: 1.25;
-  letter-spacing: -0.02em;
-}
-
-/* 首页 Hero：主标题 */
-.VPHomeHero .text {
-  font-size: clamp(36px, 4.5vw, 64px);
+  color: var(--lab-ink);
+  font-size: clamp(1.9rem, 4vw, 3.5rem);
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+}
+.VPHomeHero .text {
+  margin-top: .65rem;
+  color: var(--lab-accent);
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  font-weight: 650;
+  letter-spacing: .05em;
+  line-height: 1.5;
+}
+.VPHomeHero .tagline { font-size: clamp(1rem, 2.3vw, 1.45rem); }
+.VPHomeHero.has-image .container { text-align: left; gap: 2rem; }
+.VPHomeHero.has-image .main { width: 100%; min-width: 0; order: 1; }
+.VPHomeHero.has-image .actions { justify-content: flex-start; }
+.VPHomeHero.has-image .image { order: 2; margin: 0; min-width: 0; }
+.VPHomeHero.has-image .image-container {
+  transform: none;
+  width: 100%;
+  height: auto;
+}
+.VPHomeHero.has-image .image-src {
+  position: static;
+  transform: none;
+  width: 100%;
+  height: auto;
+  max-width: 30rem;
+  max-height: none;
+}
+@media (min-width: 60rem) {
+  .VPHomeHero.has-image .container { align-items: center; }
+  .VPHomeHero.has-image .main { width: 53%; }
+}
+.VPHomeFeatures .VPFeature {
+  border: 1px solid var(--lab-line);
+  background-color: var(--lab-panel);
+}
+.VPHomeFeatures .VPFeature .icon {
+  background: var(--vp-c-brand-soft);
+  color: var(--lab-accent);
+  font: 700 1rem/1.1 var(--vp-font-family-mono);
+}
+.lab-stage-map {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .7rem;
+  margin-block: 1.2rem;
+}
+.vp-doc .lab-stage-map a {
+  display: grid;
+  align-content: start;
+  gap: .25rem;
+  min-width: 0;
+  padding: .85rem;
+  border: 1px solid var(--lab-line);
+  border-radius: .7rem;
+  color: var(--lab-ink);
+  background: var(--lab-panel);
+  text-decoration: none;
+}
+.vp-doc .lab-stage-map a:is(:hover, :focus-visible) { border-color: var(--lab-accent); }
+.lab-stage-map span { color: var(--lab-accent); font-family: var(--vp-font-family-mono); }
+.lab-stage-map small { color: var(--vp-c-text-2); line-height: 1.45; }
+@media (max-width: 38rem) {
+  .lab-stage-map { grid-template-columns: 1fr; }
 }
 
+/* lab-card-motion：仅给可点击入口反馈，不移动正文。 */
+.VPHomeFeatures a.VPFeature:focus-visible,
+.vp-doc .lab-stage-map a:focus-visible {
+  outline: 2px solid var(--lab-accent);
+  outline-offset: 3px;
+}
+.VPHomeFeatures a.VPFeature:is(:hover, :focus-visible) {
+  border-color: var(--lab-accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .VPHomeFeatures a.VPFeature,
+  .vp-doc .lab-stage-map a {
+    transition: transform 160ms ease-out, border-color 160ms ease-out;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .VPHomeFeatures a.VPFeature:hover,
+  .vp-doc .lab-stage-map a:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* 实验任务侧栏：仅突出指针所在标题行，不改变当前页标记。 */
+@media (hover: hover) and (pointer: fine) {
+  .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item {
+    --lab-sidebar-row-gutter: .625rem;
+    width: auto;
+    margin-inline: calc(-1 * var(--lab-sidebar-row-gutter));
+    padding-inline: var(--lab-sidebar-row-gutter);
+    border-radius: .375rem;
+  }
+
+  .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item:hover {
+    background-color: var(--vp-c-bg);
+    box-shadow: 0 2px 7px color-mix(in srgb, var(--lab-accent) 18%, transparent),
+      inset 0 0 0 1px var(--lab-line);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item {
+    transition: background-color 140ms ease-out, box-shadow 140ms ease-out;
+  }
+}
 
 /* ===== Markdown 文档排版 ===== */
+
+/* 仅文档链接使用蓝色，保留实验入口卡片的配色。 */
+.vp-doc a[href]:not(:where(.lab-stage-map a)) {
+  color: var(--lab-doc-link);
+}
+
+.vp-doc a[href]:not(:where(.lab-stage-map a)):is(:hover, :focus-visible) {
+  color: var(--lab-doc-link-hover);
+}
+
+.vp-doc a[href]:not(:where(.lab-stage-map a)) > code {
+  color: inherit;
+}
 
 /* 普通正文 */
 .vp-doc p,
 .vp-doc li {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.75;
+}
+
+/* Markdown 标题统一使用粗体宋体和独立配色，正文与导航不变。 */
+.vp-doc :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--lab-doc-heading);
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  font-weight: 700;
+}
+
+.vp-doc :is(h1, h2, h3, h4, h5, h6) strong {
+  font-weight: inherit;
 }
 
 /* 一级标题 */
@@ -31,10 +185,16 @@
 
 /* 二级标题 */
 .vp-doc h2 {
+  --lab-h2-padding-top: 18px;
   font-size: 22px;
   line-height: 1.4;
   margin-top: 32px;
-  padding-top: 18px;
+  padding-top: var(--lab-h2-padding-top);
+}
+
+/* 标题正文和永久链接使用相同的顶部偏移。 */
+.vp-doc h2 > .header-anchor {
+  top: var(--lab-h2-padding-top);
 }
 
 /* 三级标题 */
@@ -50,9 +210,12 @@
   line-height: 1.5;
 }
 
-/* 表格 */
-.vp-doc table {
-  font-size: 13px;
+/* 表格比正文略紧凑，避免中文列过早折行。 */
+.vp-doc table,
+.vp-doc td p,
+.vp-doc th p,
+.vp-doc td li {
+  font-size: 14px;
 }
 
 /* 代码块 */

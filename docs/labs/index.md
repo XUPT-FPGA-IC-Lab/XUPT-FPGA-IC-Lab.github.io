@@ -4,7 +4,7 @@
 本文档仍处于草稿阶段，内容与实验要求可能调整，仅供参考。具体任务安排与验收要求以实验室确认发布的版本为准。
 :::
 
-这里集中保存实验室任务文档，供大家在线查阅。建议按下列顺序学习；具体完成范围与验收要求以各任务正文为准。
+这里集中保存实验室任务文档，供大家在线查阅。
 
 ## 零基础学习
 
@@ -16,11 +16,11 @@
 
 推荐路线：基础电路 → 流水灯 → 数码管与按键 → 小课设 → UART → FIFO 与 AXI4-Lite → VGA。具体进度按当次通知调整，各任务的仿真、下板和选做要求以正文为准。
 
-<div class="lab-stage-map" aria-label="实验阶段">
-  <a href="#基础训练"><span>01</span><strong>基础训练</strong><small>基础电路、流水灯、数码管与按键</small></a>
-  <a href="#基础综合实践"><span>02</span><strong>基础综合实践</strong><small>复用按键、数码管和状态机完成小课设</small></a>
-  <a href="#通信与显示"><span>03</span><strong>模块与接口</strong><small>UART、FIFO／AXI4-Lite、VGA</small></a>
-</div>
+<ol class="lab-stage-map" aria-label="实验阶段">
+  <li><a href="#基础训练"><span>01</span><strong>基础训练</strong><small>基础电路、流水灯、数码管与按键</small></a></li>
+  <li><a href="#基础综合实践"><span>02</span><strong>基础综合实践</strong><small>复用按键、数码管和状态机完成小课设</small></a></li>
+  <li><a href="#通信与显示"><span>03</span><strong>模块与接口</strong><small>UART、FIFO／AXI4-Lite、VGA</small></a></li>
+</ol>
 
 ## 基础训练
 

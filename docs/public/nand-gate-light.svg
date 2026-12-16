@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title desc">
+  <title id="title">与非门逻辑示意图</title>
+  <desc id="desc">输入 A、B 接入一个与非门，经反相圆圈后输出 Y。</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#33414f" stroke-width="4">
+      <path d="M 90,145 H 280 M 90,235 H 280"/>
+      <path d="M 280,90 H 380 A 100,100 0 0 1 380,290 H 280 Z"/>
+    </g>
+    <g stroke="#08766f" stroke-width="4">
+      <circle cx="492" cy="190" r="12"/>
+      <path d="M 504,190 H 690"/>
+    </g>
+  </g>
+  <g fill="#33414f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" text-anchor="end">
+    <text x="68" y="152">A</text>
+    <text x="68" y="242">B</text>
+  </g>
+  <text x="706" y="197" fill="#08766f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22">Y</text>
+</svg>

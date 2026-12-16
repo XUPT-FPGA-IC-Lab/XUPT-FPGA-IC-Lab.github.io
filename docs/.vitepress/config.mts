@@ -55,8 +55,45 @@ export default defineConfig({
 
   // 组织主页仓库：<组织名>.github.io
   base: '/',
+  lastUpdated: true,
+
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'FPGA & IC 创新实验室' }],
+    ['meta', { property: 'og:title', content: 'FPGA & IC 创新实验室' }],
+    ['meta', { property: 'og:description', content: '西安邮电大学 FPGA & IC 创新实验室' }],
+    ['meta', { property: 'og:image', content: 'https://xupt-fpga-ic-lab.github.io/og-image.png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
+  ],
 
   themeConfig: {
+    logo: {
+      light: '/logo-light.svg',
+      dark: '/logo-dark.svg',
+      alt: 'FPGA & IC 创新实验室'
+    },
+
+    footer: {
+      message: '西安邮电大学 FPGA & IC 创新实验室'
+    },
+
+    darkModeSwitchLabel: '外观',
+    lightModeSwitchTitle: '切换到浅色模式',
+    darkModeSwitchTitle: '切换到深色模式',
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '回到顶部',
+
+    notFound: {
+      title: '页面不存在',
+      quote: '这个地址没有对应内容，可能是文档已经调整或链接有误。',
+      linkLabel: '返回首页',
+      linkText: '回到首页'
+    },
+
     socialLinks: [
       {
         icon: 'github',
@@ -77,11 +114,44 @@ export default defineConfig({
     },
 
     search: {
-      provider: 'local'
+      provider: 'local',
+      options: {
+        translations: {
+          button: {
+            buttonText: '搜索文档',
+            buttonAriaLabel: '搜索文档'
+          },
+          modal: {
+            displayDetails: '显示详细列表',
+            resetButtonTitle: '清除搜索',
+            backButtonTitle: '关闭搜索',
+            noResultsText: '没有找到相关结果',
+            footer: {
+              selectText: '选择',
+              selectKeyAriaLabel: '回车',
+              navigateText: '切换',
+              navigateUpKeyAriaLabel: '上方向键',
+              navigateDownKeyAriaLabel: '下方向键',
+              closeText: '关闭',
+              closeKeyAriaLabel: 'esc'
+            }
+          }
+        }
+      }
     },
 
     outline: {
       label: '本页目录'
+    },
+
+    lastUpdated: {
+      text: '最后更新',
+      formatOptions: {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        forceLocale: true
+      }
     },
 
     docFooter: {

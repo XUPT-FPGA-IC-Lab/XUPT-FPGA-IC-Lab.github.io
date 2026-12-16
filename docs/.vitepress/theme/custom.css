@@ -1,49 +1,143 @@
-/* 首屏与任务入口共用一组配色，正文沿用原排版。 */
+/* 全局配色：墨色文字 + 单一青绿强调色，浅色/暗色各一套。 */
 :root {
   --vp-font-family-base: "Noto Sans SC Variable", "Noto Sans CJK SC", "Source Han Sans SC",
     system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
   --vp-font-family-mono: "IBM Plex Mono", ui-monospace, "Noto Sans SC Variable",
     "Noto Sans CJK SC", monospace;
-  --lab-accent: #087e76;
-  --lab-line: #dce7ea;
-  --lab-panel: #f3f8fa;
-  --lab-ink: #142b47;
-  --lab-doc-heading: #17243a;
-  --lab-doc-link: #1856b3;
-  --lab-doc-link-hover: #123d83;
-  --vp-c-brand-1: #08766f;
+
+  --lab-accent: #08766f;
+  --lab-accent-hover: #06564f;
+  --lab-line: #c2ccd2;
+  --lab-panel: #f4f6f6;
+  --lab-ink: #1a2a3a;
+  --lab-doc-heading: #16202c;
+  --lab-on-accent: #ffffff;
+
+  --vp-c-brand-1: var(--lab-accent);
   --vp-c-brand-2: #076a64;
   --vp-c-brand-3: #075e59;
-  --vp-c-brand-soft: #087e761a;
+  --vp-c-brand-soft: #08766f1a;
+
+  --vp-c-divider: var(--lab-line);
+  --vp-c-gutter: var(--lab-line);
+  --vp-code-block-bg: var(--lab-panel);
+  --vp-code-bg: #eaf1f1;
+  --vp-code-color: #0a5c57;
+
+  --vp-button-brand-text: var(--lab-on-accent);
+  --vp-button-brand-bg: var(--lab-accent);
+  --vp-button-brand-hover-text: var(--lab-on-accent);
+  --vp-button-brand-hover-bg: var(--lab-accent-hover);
+  --vp-button-brand-active-text: var(--lab-on-accent);
+  --vp-button-brand-active-bg: #04443f;
+
+  --vp-button-alt-border: #8796a3;
+  --vp-button-alt-text: var(--lab-ink);
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-hover-border: var(--lab-ink);
+  --vp-button-alt-hover-text: var(--lab-ink);
+  --vp-button-alt-hover-bg: var(--lab-panel);
+  --vp-button-alt-active-text: var(--lab-ink);
+  --vp-button-alt-active-bg: #e7eeee;
+
+  --vp-home-hero-name-color: var(--lab-ink);
+  --vp-home-hero-name-background: transparent;
+  --vp-home-hero-image-background-image: none;
 }
+
 .dark {
-  --lab-accent: #73e3d3;
-  --lab-line: #2c414f;
-  --lab-panel: #17232d;
-  --lab-ink: #e3eef8;
-  --lab-doc-heading: #f2f6ff;
-  --lab-doc-link: #91bfff;
-  --lab-doc-link-hover: #bddbff;
-  --vp-c-brand-1: #73e3d3;
-  --vp-c-brand-2: #6bd8cb;
-  --vp-c-brand-3: #0a635c;
-  --vp-c-brand-soft: #73e3d326;
+  --lab-accent: #7fd9ce;
+  --lab-accent-hover: #a9eae2;
+  --lab-line: #3d4852;
+  --lab-panel: #232a31;
+  --lab-ink: #e6edf3;
+  --lab-doc-heading: #e8eef4;
+  --lab-on-accent: #10201f;
+
+  --vp-c-brand-1: var(--lab-accent);
+  --vp-c-brand-2: #73c9bf;
+  --vp-c-brand-3: #0a625c;
+  --vp-c-brand-soft: #7fd9ce26;
+
+  --vp-code-block-bg: #171c20;
+  --vp-code-bg: #2a3238;
+  --vp-code-color: #a9eae2;
+
+  --vp-button-brand-text: var(--lab-on-accent);
+  --vp-button-brand-bg: var(--lab-accent);
+  --vp-button-brand-hover-text: var(--lab-on-accent);
+  --vp-button-brand-hover-bg: var(--lab-accent-hover);
+  --vp-button-brand-active-text: var(--lab-on-accent);
+  --vp-button-brand-active-bg: #c0f2ec;
+
+  --vp-button-alt-border: #5d6c78;
+  --vp-button-alt-text: var(--lab-ink);
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-hover-border: var(--lab-ink);
+  --vp-button-alt-hover-text: var(--lab-ink);
+  --vp-button-alt-hover-bg: var(--lab-panel);
+  --vp-button-alt-active-text: var(--lab-ink);
+  --vp-button-alt-active-bg: #2a323a;
+}
+
+/* 按钮统一为圆角矩形，使用实心强调色主按钮 + 描边次按钮。 */
+.VPButton.small[class],
+.VPButton.medium[class],
+.VPButton.big[class] {
+  border-radius: .5rem;
+  font-weight: 600;
+}
+.VPButton:focus-visible {
+  outline: 2px solid var(--lab-accent);
+  outline-offset: 3px;
+}
+
+/* 中文排版：中西文自动间距与标点避头尾规则由浏览器渐进支持。 */
+body {
+  text-autospace: normal;
+  text-spacing-trim: normal;
+  line-break: strict;
+}
+
+code,
+pre,
+kbd,
+samp {
+  text-autospace: no-autospace;
+}
+
+/* 首页首屏 */
+.VPHomeHero .heading {
+  display: flex;
+  flex-direction: column;
 }
 .VPHomeHero .name {
   color: var(--lab-ink);
-  font-size: clamp(1.9rem, 4vw, 3.5rem);
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  font-size: clamp(1.85rem, 3.6vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: .01em;
+}
+.VPHomeHero .name.clip {
+  -webkit-text-fill-color: var(--lab-ink);
 }
 .VPHomeHero .text {
-  margin-top: .65rem;
-  color: var(--lab-accent);
-  font-size: clamp(1rem, 1.6vw, 1.3rem);
-  font-weight: 650;
-  letter-spacing: .05em;
+  order: -1;
+  margin: 0 0 .7rem;
+  color: var(--vp-c-text-2);
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: .14em;
   line-height: 1.5;
 }
-.VPHomeHero .tagline { font-size: clamp(1rem, 2.3vw, 1.45rem); }
+.VPHomeHero .tagline {
+  max-width: 32rem;
+  margin-top: .9rem;
+  color: var(--vp-c-text-1);
+  font-size: clamp(.98rem, 1.35vw, 1.18rem);
+  line-height: 1.75;
+}
 .VPHomeHero.has-image .container { text-align: left; gap: 2rem; }
 .VPHomeHero.has-image .main { width: 100%; min-width: 0; order: 1; }
 .VPHomeHero.has-image .actions { justify-content: flex-start; }
@@ -65,63 +159,159 @@
   .VPHomeHero.has-image .container { align-items: center; }
   .VPHomeHero.has-image .main { width: 53%; }
 }
+
+/* 首页入口卡片 */
 .VPHomeFeatures .VPFeature {
   border: 1px solid var(--lab-line);
+  border-radius: .5rem;
   background-color: var(--lab-panel);
 }
-.VPHomeFeatures .VPFeature .icon {
-  background: var(--vp-c-brand-soft);
-  color: var(--lab-accent);
-  font: 700 1rem/1.1 var(--vp-font-family-mono);
-}
-.lab-stage-map {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .7rem;
-  margin-block: 1.2rem;
-}
-.vp-doc .lab-stage-map a {
-  display: grid;
-  align-content: start;
-  gap: .25rem;
-  min-width: 0;
-  padding: .85rem;
-  border: 1px solid var(--lab-line);
-  border-radius: .7rem;
-  color: var(--lab-ink);
-  background: var(--lab-panel);
-  text-decoration: none;
-}
-.vp-doc .lab-stage-map a:is(:hover, :focus-visible) { border-color: var(--lab-accent); }
-.lab-stage-map span { color: var(--lab-accent); font-family: var(--vp-font-family-mono); }
-.lab-stage-map small { color: var(--vp-c-text-2); line-height: 1.45; }
-@media (max-width: 38rem) {
-  .lab-stage-map { grid-template-columns: 1fr; }
-}
-
-/* lab-card-motion：仅给可点击入口反馈，不移动正文。 */
-.VPHomeFeatures a.VPFeature:focus-visible,
-.vp-doc .lab-stage-map a:focus-visible {
+.VPHomeFeatures a.VPFeature:focus-visible {
   outline: 2px solid var(--lab-accent);
   outline-offset: 3px;
 }
 .VPHomeFeatures a.VPFeature:is(:hover, :focus-visible) {
   border-color: var(--lab-accent);
 }
-@media (prefers-reduced-motion: no-preference) {
-  .VPHomeFeatures a.VPFeature,
-  .vp-doc .lab-stage-map a {
-    transition: transform 160ms ease-out, border-color 160ms ease-out;
-  }
+.VPHomeFeatures .VPFeature .box {
+  padding: 1.35rem 1.4rem;
 }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .VPHomeFeatures a.VPFeature:hover,
-  .vp-doc .lab-stage-map a:hover {
-    transform: translateY(-2px);
+.VPHomeFeatures .VPFeature .title {
+  color: var(--lab-ink);
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.VPHomeFeatures .VPFeature .details {
+  padding-top: .45rem;
+  color: var(--vp-c-text-2);
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.VPHomeFeatures .VPFeature .link-text {
+  padding-top: 1rem;
+}
+.VPHomeFeatures .VPFeature .link-text-value {
+  color: var(--lab-accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+.VPHomeFeatures .VPFeature .link-text-icon {
+  margin-left: .25rem;
+  font-size: .9em;
+  opacity: .75;
+}
+
+/* 实验阶段：讲义式编号列表 */
+.vp-doc .lab-stage-map {
+  display: grid;
+  gap: 0;
+  margin: 1.5rem 0;
+  padding: 0;
+  border-block: 1px solid var(--lab-line);
+  list-style: none;
+}
+.vp-doc .lab-stage-map li {
+  margin: 0;
+}
+.vp-doc .lab-stage-map li + li {
+  margin-top: 0;
+  border-top: 1px solid var(--lab-line);
+}
+.vp-doc .lab-stage-map a {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  column-gap: .75rem;
+  padding: .7rem 0;
+  color: var(--lab-ink);
+  text-decoration: none;
+}
+.vp-doc .lab-stage-map a:focus-visible {
+  outline: 2px solid var(--lab-accent);
+  outline-offset: 3px;
+}
+.vp-doc .lab-stage-map span {
+  grid-row: 1 / span 2;
+  color: var(--lab-accent);
+  font-family: var(--vp-font-family-mono);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.vp-doc .lab-stage-map strong {
+  color: var(--lab-ink);
+  font-size: 15.5px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.vp-doc .lab-stage-map small {
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+.vp-doc .lab-stage-map a:is(:hover, :focus-visible) strong {
+  color: var(--lab-accent);
+}
+
+/* 首页收尾：纳新入口 */
+.lab-join-band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--lab-line);
+}
+.vp-doc .lab-join-band .lab-join-title {
+  margin: 0 0 .3rem;
+  color: var(--lab-ink);
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.vp-doc .lab-join-band .lab-join-text {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+.vp-doc a.lab-join-link {
+  flex: none;
+  padding: .55rem 1rem;
+  border: 1px solid var(--lab-accent);
+  border-radius: .5rem;
+  background: var(--lab-accent);
+  color: var(--lab-on-accent);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.vp-doc a.lab-join-link:is(:hover, :focus-visible) {
+  border-color: var(--lab-accent-hover);
+  background: var(--lab-accent-hover);
+  color: var(--lab-on-accent);
+  text-decoration: none;
+}
+@media (max-width: 40rem) {
+  .lab-join-band {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .9rem;
   }
 }
 
-/* 实验任务侧栏：仅突出指针所在标题行，不改变当前页标记。 */
+/* 侧栏与目录：突出当前项，弱化悬停背景。 */
+.VPSidebarItem.is-active > .item .text {
+  color: var(--lab-accent);
+  font-weight: 600;
+}
+
+.VPDocOutlineItem .outline-link.active {
+  color: var(--lab-accent);
+}
+
 @media (hover: hover) and (pointer: fine) {
   .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item {
     --lab-sidebar-row-gutter: .625rem;
@@ -132,30 +322,26 @@
   }
 
   .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item:hover {
-    background-color: var(--vp-c-bg);
-    box-shadow: 0 2px 7px color-mix(in srgb, var(--lab-accent) 18%, transparent),
-      inset 0 0 0 1px var(--lab-line);
-  }
-}
-
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .VPSidebar:has(a[href="/labs/"]) .VPSidebarItem > .item {
-    transition: background-color 140ms ease-out, box-shadow 140ms ease-out;
+    background-color: var(--lab-panel);
   }
 }
 
 /* ===== Markdown 文档排版 ===== */
 
-/* 仅文档链接使用蓝色，保留实验入口卡片的配色。 */
-.vp-doc a[href]:not(:where(.lab-stage-map a)) {
-  color: var(--lab-doc-link);
+/* 文档链接跟随全站强调色，保留下划线但弱化。 */
+.vp-doc a[href]:not(:where(.lab-stage-map a, .lab-join-link)) {
+  color: var(--lab-accent);
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
 }
 
-.vp-doc a[href]:not(:where(.lab-stage-map a)):is(:hover, :focus-visible) {
-  color: var(--lab-doc-link-hover);
+.vp-doc a[href]:not(:where(.lab-stage-map a, .lab-join-link)):is(:hover, :focus-visible) {
+  color: var(--lab-accent-hover);
+  text-decoration-color: currentColor;
 }
 
-.vp-doc a[href]:not(:where(.lab-stage-map a)) > code {
+.vp-doc a[href]:not(:where(.lab-stage-map a, .lab-join-link)) > code {
   color: inherit;
 }
 
@@ -166,11 +352,21 @@
   line-height: 1.75;
 }
 
-/* Markdown 标题统一使用粗体宋体和独立配色，正文与导航不变。 */
+.vp-doc p,
+.vp-doc li {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--lab-accent) 22%, transparent);
+}
+
+/* 文档标题统一使用无衬线粗体，接近讲义排版。 */
 .vp-doc :is(h1, h2, h3, h4, h5, h6) {
   color: var(--lab-doc-heading);
-  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  font-family: var(--vp-font-family-base);
   font-weight: 700;
+  text-wrap: balance;
 }
 
 .vp-doc :is(h1, h2, h3, h4, h5, h6) strong {
@@ -185,11 +381,12 @@
 
 /* 二级标题 */
 .vp-doc h2 {
-  --lab-h2-padding-top: 18px;
-  font-size: 22px;
-  line-height: 1.4;
-  margin-top: 32px;
+  --lab-h2-padding-top: 16px;
+  margin-top: 36px;
   padding-top: var(--lab-h2-padding-top);
+  border-top-color: var(--lab-line);
+  font-size: 21px;
+  line-height: 1.45;
 }
 
 /* 标题正文和永久链接使用相同的顶部偏移。 */
@@ -199,18 +396,21 @@
 
 /* 三级标题 */
 .vp-doc h3 {
-  font-size: 18px;
-  line-height: 1.4;
   margin-top: 24px;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.45;
 }
 
 /* 四级标题 */
 .vp-doc h4 {
+  margin-top: 20px;
   font-size: 16px;
+  font-weight: 650;
   line-height: 1.5;
 }
 
-/* 表格比正文略紧凑，避免中文列过早折行。 */
+/* 表格：表头用面板色，去掉斑马纹，保持讲义式清爽。 */
 .vp-doc table,
 .vp-doc td p,
 .vp-doc th p,
@@ -218,13 +418,140 @@
   font-size: 14px;
 }
 
+.vp-doc tr,
+.vp-doc th,
+.vp-doc td {
+  border-color: var(--lab-line);
+}
+
+.vp-doc tr {
+  background-color: transparent;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+.vp-doc th,
+.vp-doc td {
+  padding: .55rem .85rem;
+}
+
+.vp-doc th {
+  color: var(--vp-c-text-1);
+  background-color: var(--lab-panel);
+  font-weight: 600;
+}
+
+/* 文档图片：统一边框和圆角，暗色下用边框隔开白底截图。 */
+.vp-doc img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--lab-line);
+  border-radius: .375rem;
+  background-color: var(--vp-c-bg);
+}
+
 /* 代码块 */
+.vp-doc div[class*="language-"] {
+  border: 1px solid var(--lab-line);
+}
+
 .vp-doc div[class*="language-"] code {
   font-size: 13px;
 }
 
 /* 行内代码 */
 .vp-doc :not(pre) > code {
-  font-size: 0.9em;
+  padding: .15rem .35rem;
+  border-radius: .3rem;
+  font-size: .9em;
 }
 
+/* 移动端：收紧字号，代码块横向铺满并去掉侧边框。 */
+@media (max-width: 40rem) {
+  .VPHomeHero .name {
+    font-size: 1.75rem;
+  }
+  .VPHomeHero.has-image .container {
+    gap: 1.25rem;
+  }
+  .VPHomeHero.has-image .actions {
+    padding-top: 1.25rem;
+  }
+  .VPHomeHero.has-image .image-src {
+    max-width: 16rem;
+    margin-inline: auto;
+  }
+
+  .vp-doc h1 {
+    font-size: 25px;
+  }
+  .vp-doc h2 {
+    margin-top: 30px;
+    font-size: 20px;
+  }
+  .vp-doc h3 {
+    font-size: 17px;
+  }
+  .vp-doc > div[class*="language-"] {
+    margin-inline: -1.5rem;
+    border-inline: 0;
+    border-radius: 0;
+  }
+}
+
+/* 提示块：左边框加浅色底，降低默认配色的饱和度。 */
+.vp-doc .custom-block {
+  margin: .75rem 0;
+  padding: .45rem .75rem;
+  border: 1px solid var(--lab-line);
+  border-left-width: 3px;
+  border-radius: .375rem;
+  background-color: var(--lab-panel);
+  color: var(--vp-c-text-1);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.vp-doc .custom-block p {
+  margin: .25rem 0;
+  line-height: 1.6;
+}
+
+.vp-doc .custom-block p:first-child {
+  margin: 0;
+}
+
+.vp-doc .custom-block.tip {
+  border-left-color: var(--vp-c-tip-1);
+  background-color: color-mix(in srgb, var(--vp-c-tip-1) 6%, var(--vp-c-bg));
+}
+
+.vp-doc .custom-block.info,
+.vp-doc .custom-block.note {
+  border-left-color: var(--vp-c-default-1);
+}
+
+.vp-doc .custom-block.important {
+  border-left-color: var(--vp-c-important-1);
+  background-color: color-mix(in srgb, var(--vp-c-important-1) 6%, var(--vp-c-bg));
+}
+
+.vp-doc .custom-block.warning,
+.vp-doc .custom-block.caution {
+  border-left-color: var(--vp-c-warning-1);
+  background-color: color-mix(in srgb, var(--vp-c-warning-1) 7%, var(--vp-c-bg));
+}
+
+.vp-doc .custom-block.danger {
+  border-left-color: var(--vp-c-danger-1);
+  background-color: color-mix(in srgb, var(--vp-c-danger-1) 6%, var(--vp-c-bg));
+}
+
+.vp-doc .custom-block .custom-block-title {
+  color: var(--lab-doc-heading);
+  font-size: 13.5px;
+  font-weight: 600;
+}

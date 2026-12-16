@@ -1,27 +1,43 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref } from 'vue'
+import { ref } from 'vue'
 import qrImage from './assets/qq-recruitment.png'
 
-const hovering = ref(false)
+const open = ref(false)
 
 function preview(event: PointerEvent) {
-  if (event.pointerType === 'mouse') hovering.value = true
+  if (event.pointerType === 'mouse') open.value = true
 }
 
-function dismiss(event: KeyboardEvent) {
-  if (event.key === 'Escape') hovering.value = false
+function hideOnPointerLeave(event: PointerEvent) {
+  if (event.pointerType === 'mouse') open.value = false
 }
 
-onMounted(() => window.addEventListener('keydown', dismiss))
-onUnmounted(() => window.removeEventListener('keydown', dismiss))
+function hide() {
+  open.value = false
+}
 </script>
 
 <template>
   <div class="qq-qr">
     <span>详情请进入纳新 QQ 群了解：</span>
-    <span class="qq-qr-target" @pointerleave="hovering = false">
-      <strong class="qq-qr-number" @pointerenter="preview">975350856</strong>
-      <span v-show="hovering" class="qq-qr-panel">
+    <span
+      class="qq-qr-target"
+      @pointerenter="preview"
+      @pointerleave="hideOnPointerLeave"
+    >
+      <button
+        type="button"
+        class="qq-qr-number"
+        aria-controls="qq-qr-panel"
+        :aria-expanded="open"
+        @click="open = true"
+        @focus="open = true"
+        @blur="hide"
+        @keydown.escape="hide"
+      >
+        975350856
+      </button>
+      <span v-show="open" id="qq-qr-panel" class="qq-qr-panel">
         <img
           :src="qrImage"
           alt="FPGA 与 IC 创新实验室纳新 QQ 群二维码，群号 975350856"
@@ -44,9 +60,20 @@ onUnmounted(() => window.removeEventListener('keydown', dismiss))
   display: inline-block;
 }
 .qq-qr-number {
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--vp-c-brand-1);
+  font: inherit;
+  font-weight: 600;
   text-decoration: underline dashed;
   text-underline-offset: .24em;
+  cursor: pointer;
+}
+.qq-qr-number:focus-visible {
+  outline: 2px solid var(--lab-accent);
+  outline-offset: 3px;
+  border-radius: .2rem;
 }
 .qq-qr-panel {
   position: absolute;
@@ -56,7 +83,7 @@ onUnmounted(() => window.removeEventListener('keydown', dismiss))
   width: min(17rem, 100%);
   padding: .5rem;
   border: 1px solid var(--lab-line);
-  border-radius: .625rem;
+  border-radius: .5rem;
   background: var(--vp-c-bg);
   box-shadow: 0 8px 24px rgb(0 0 0 / 16%);
 }

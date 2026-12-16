@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title desc">
+  <title id="title">可编程逻辑门阵列示意图</title>
+  <desc id="desc">矩阵排列的逻辑门单元方块，通过横纵交错的布线通道互联，一条强调色信号路径沿通道进入其中一个逻辑单元。</desc>
+
+  <!-- 布线通道网格 -->
+  <g fill="none" stroke="#778a99" stroke-width="1.2" opacity=".6" stroke-linecap="round">
+    <path d="M156 19 V361"/>
+    <path d="M248 19 V361"/>
+    <path d="M336 19 V361"/>
+    <path d="M424 19 V361"/>
+    <path d="M512 19 V361"/>
+    <path d="M604 19 V361"/>
+    <path d="M156 19 H604"/>
+    <path d="M156 108 H604"/>
+    <path d="M156 190 H604"/>
+    <path d="M156 272 H604"/>
+    <path d="M156 361 H604"/>
+  </g>
+  <g fill="#778a99" opacity=".55">
+    <circle cx="248" cy="108" r="1.8"/>
+    <circle cx="248" cy="190" r="1.8"/>
+    <circle cx="248" cy="272" r="1.8"/>
+    <circle cx="336" cy="108" r="1.8"/>
+    <circle cx="336" cy="190" r="1.8"/>
+    <circle cx="336" cy="272" r="1.8"/>
+    <circle cx="424" cy="108" r="1.8"/>
+    <circle cx="424" cy="190" r="1.8"/>
+    <circle cx="424" cy="272" r="1.8"/>
+    <circle cx="512" cy="108" r="1.8"/>
+    <circle cx="512" cy="190" r="1.8"/>
+    <circle cx="512" cy="272" r="1.8"/>
+  </g>
+
+  <!-- 逻辑单元与通道的连接 -->
+  <g fill="none" stroke="#778a99" stroke-width="1.4" stroke-linecap="round">
+    <path d="M156 67 H180 M228 67 H248"/>
+    <path d="M204 19 V43 M204 91 V108"/>
+    <path d="M248 67 H268 M316 67 H336"/>
+    <path d="M292 19 V43 M292 91 V108"/>
+    <path d="M336 67 H356 M404 67 H424"/>
+    <path d="M380 19 V43 M380 91 V108"/>
+    <path d="M424 67 H444 M492 67 H512"/>
+    <path d="M468 19 V43 M468 91 V108"/>
+    <path d="M512 67 H532 M580 67 H604"/>
+    <path d="M556 19 V43 M556 91 V108"/>
+    <path d="M156 149 H180 M228 149 H248"/>
+    <path d="M204 108 V125 M204 173 V190"/>
+    <path d="M248 149 H268 M316 149 H336"/>
+    <path d="M292 108 V125 M292 173 V190"/>
+    <path d="M336 149 H356 M404 149 H424"/>
+    <path d="M380 108 V125 M380 173 V190"/>
+    <path d="M424 149 H444 M492 149 H512"/>
+    <path d="M468 108 V125 M468 173 V190"/>
+    <path d="M512 149 H532 M580 149 H604"/>
+    <path d="M556 108 V125 M556 173 V190"/>
+    <path d="M156 231 H180 M228 231 H248"/>
+    <path d="M204 190 V207 M204 255 V272"/>
+    <path d="M248 231 H268 M316 231 H336"/>
+    <path d="M292 190 V207 M292 255 V272"/>
+    <path d="M336 231 H356 M404 231 H424"/>
+    <path d="M380 190 V207 M380 255 V272"/>
+    <path d="M424 231 H444 M492 231 H512"/>
+    <path d="M468 190 V207 M468 255 V272"/>
+    <path d="M512 231 H532 M580 231 H604"/>
+    <path d="M556 190 V207 M556 255 V272"/>
+    <path d="M156 313 H180 M228 313 H248"/>
+    <path d="M204 272 V289 M204 337 V361"/>
+    <path d="M248 313 H268 M316 313 H336"/>
+    <path d="M292 272 V289 M292 337 V361"/>
+    <path d="M336 313 H356 M404 313 H424"/>
+    <path d="M380 272 V289 M380 337 V361"/>
+    <path d="M424 313 H444 M492 313 H512"/>
+    <path d="M468 272 V289 M468 337 V361"/>
+    <path d="M512 313 H532 M580 313 H604"/>
+    <path d="M556 272 V289 M556 337 V361"/>
+  </g>
+
+  <!-- 输入输出端口 -->
+  <g fill="none" stroke="#778a99" stroke-width="1.6" stroke-linecap="round">
+    <path d="M112 67 H156 M604 67 H648"/>
+    <path d="M112 149 H156 M604 149 H648"/>
+    <path d="M112 231 H156 M604 231 H648"/>
+    <path d="M112 313 H156 M604 313 H648"/>
+  </g>
+  <g fill="none" stroke="#778a99" stroke-width="1.6">
+    <circle cx="112" cy="67" r="3.4"/>
+    <circle cx="648" cy="67" r="3.4"/>
+    <circle cx="112" cy="149" r="3.4"/>
+    <circle cx="648" cy="149" r="3.4"/>
+    <circle cx="112" cy="231" r="3.4"/>
+    <circle cx="648" cy="231" r="3.4"/>
+    <circle cx="112" cy="313" r="3.4"/>
+    <circle cx="648" cy="313" r="3.4"/>
+  </g>
+
+  <!-- 逻辑门单元 -->
+  <g fill="#232a31" stroke="#d7e1ea" stroke-width="2">
+    <rect x="180" y="43" width="48" height="48" rx="6"/>
+    <rect x="268" y="43" width="48" height="48" rx="6"/>
+    <rect x="356" y="43" width="48" height="48" rx="6"/>
+    <rect x="444" y="43" width="48" height="48" rx="6"/>
+    <rect x="532" y="43" width="48" height="48" rx="6"/>
+    <rect x="180" y="125" width="48" height="48" rx="6"/>
+    <rect x="268" y="125" width="48" height="48" rx="6"/>
+    <rect x="356" y="125" width="48" height="48" rx="6"/>
+    <rect x="444" y="125" width="48" height="48" rx="6"/>
+    <rect x="532" y="125" width="48" height="48" rx="6"/>
+    <rect x="180" y="207" width="48" height="48" rx="6"/>
+    <rect x="268" y="207" width="48" height="48" rx="6"/>
+    <rect x="356" y="207" width="48" height="48" rx="6"/>
+    <rect x="444" y="207" width="48" height="48" rx="6"/>
+    <rect x="532" y="207" width="48" height="48" rx="6"/>
+    <rect x="180" y="289" width="48" height="48" rx="6"/>
+    <rect x="268" y="289" width="48" height="48" rx="6"/>
+    <rect x="356" y="289" width="48" height="48" rx="6"/>
+    <rect x="444" y="289" width="48" height="48" rx="6"/>
+    <rect x="532" y="289" width="48" height="48" rx="6"/>
+  </g>
+  <g fill="none" stroke="#778a99" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <g transform="translate(204 67)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(292 67)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(380 67)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(468 67)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(556 67)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(204 149)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(292 149)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(380 149)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(468 149)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(556 149)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(204 231)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(292 231)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(380 231)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(556 231)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(204 313)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(292 313)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(380 313)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(468 313)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+    <g transform="translate(556 313)"><path d="M-15 -4 H-9 M-15 4 H-9"/><path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/><circle cx="7.5" cy="0" r="2.5"/><path d="M10 0 H15"/></g>
+  </g>
+
+  <rect x="444" y="207" width="48" height="48" rx="6" fill="#7fd9ce" fill-opacity=".16" stroke="#7fd9ce" stroke-width="2.2"/>
+  <g transform="translate(468 231)" fill="none" stroke="#7fd9ce" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-15 -4 H-9 M-15 4 H-9"/>
+    <path d="M-9 -8 H-3 A8 8 0 0 1 -3 8 H-9 Z"/>
+    <circle cx="7.5" cy="0" r="2.5"/>
+    <path d="M10 0 H15"/>
+  </g>
+
+  <!-- 强调色信号路径 -->
+  <path d="M112 149 H156 V190 H336 V108 H424 V231 H444" fill="none" stroke="#7fd9ce" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#7fd9ce">
+    <circle cx="112" cy="149" r="4.2"/>
+    <circle cx="156" cy="190" r="2.6"/>
+    <circle cx="336" cy="190" r="2.6"/>
+    <circle cx="336" cy="108" r="2.6"/>
+    <circle cx="424" cy="108" r="2.6"/>
+    <circle cx="424" cy="231" r="2.6"/>
+    <circle cx="444" cy="231" r="3.2"/>
+  </g>
+  <circle cx="112" cy="149" r="8" fill="none" stroke="#7fd9ce" stroke-width="1.8"/>
+</svg>

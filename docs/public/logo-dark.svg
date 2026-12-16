@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="FPGA &amp; IC 创新实验室">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#e6edf3" stroke-width="2.6">
+      <path d="M3,14 H14 M3,26 H14"/>
+      <path d="M14,9 H19 A11,11 0 0 1 19,31 H14 Z"/>
+    </g>
+    <g stroke="#7fd9ce" stroke-width="2.6">
+      <circle cx="33.5" cy="20" r="3"/>
+      <path d="M36.5,20 H39"/>
+    </g>
+  </g>
+</svg>

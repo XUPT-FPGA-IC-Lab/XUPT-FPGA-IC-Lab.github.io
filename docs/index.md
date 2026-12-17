@@ -4,18 +4,18 @@ layout: home
 hero:
   name: "FPGA & IC 创新实验室"
   text: "西安邮电大学"
-  tagline: "围绕数字系统设计与 FPGA 开发开展学习和实践"
+  tagline: "数字系统设计与实践"
   image:
     light: /nand-gate-light.svg
     dark: /nand-gate-dark.svg
     alt: "与非门逻辑示意图：输入 A、B 经与非门输出 Y"
   actions:
-    - theme: brand
-      text: 开始学习
-      link: /labs/
     - theme: alt
       text: 了解实验室
       link: /about/
+    - theme: brand
+      text: 开始学习
+      link: /labs/
 
 features:
   - title: 零基础学习
@@ -23,7 +23,7 @@ features:
     link: /labs/basics/
     linkText: 查看学习路线
   - title: 实验任务
-    details: 基础电路、流水灯、数码管、小课设、UART、AXI 与 VGA，分阶段完成训练。
+    details: 从基础模块到电路系统搭建，逐步学习。
     link: /labs/
     linkText: 浏览任务目录
   - title: 项目与竞赛

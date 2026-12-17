@@ -36,13 +36,22 @@ const labSidebar = [
       { text: 'UART 串口通信', link: '/labs/uart' },
       { text: '模块间握手与数据传输', link: '/labs/valid-ready' },
       { text: '同步 FIFO 设计', link: '/labs/sync-fifo' },
-      { text: 'AXI4-Lite 总线设计', link: '/labs/axi-lite' }
+      { text: 'AXI4-Lite 总线设计', link: '/labs/axi-lite' },
+      { text: '流水线设计与性能分析', link: '/labs/pipeline' },
+      { text: '存储器与数据访问', link: '/labs/memory' },
+      { text: '跨时钟域设计', link: '/labs/cdc' }
     ]
   },
   {
     text: 'FPGA 专项实践',
     items: [
       { text: 'VGA 图像显示实验', link: '/labs/vga' }
+    ]
+  },
+  {
+    text: '进阶综合实践',
+    items: [
+      { text: '进阶综合课设', link: '/labs/advanced-project' }
     ]
   },
   {
@@ -83,12 +92,6 @@ export default defineConfig({
   ],
 
   themeConfig: {
-    logo: {
-      light: '/logo-light.svg',
-      dark: '/logo-dark.svg',
-      alt: 'FPGA & IC 创新实验室'
-    },
-
     footer: {
       message: '西安邮电大学 FPGA & IC 创新实验室'
     },

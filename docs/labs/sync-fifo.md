@@ -41,3 +41,5 @@ make wave LAB=fifo TC=2    # 查看第 2 个用例的波形（GTKWave）
 使用框架原有 Testbench 和 Checker，不通过修改它们绕过检查。若见到 `OUT: out_valid dropped before handshake`，检查发送方是否在握手前撤销了 `valid`；若发生超时，沿请求和响应检查 `valid`、`ready` 是否实际相遇；数据不一致时，对照本实验 `tb_top.sv` 的参考模型与实际握手、数据波形。
 
 接下来可以学习 [AXI4-Lite 总线设计](./axi-lite)，把单通道握手的经验用到不同职责的通道上。
+
+想理解 FIFO 底层的地址访问，可以继续学习[存储器与数据访问](./memory)；读写时钟不同时，参见[跨时钟域设计](./cdc)。

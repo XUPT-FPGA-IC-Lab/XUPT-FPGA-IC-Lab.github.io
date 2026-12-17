@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="317px" viewBox="0 0 647 317">
+  <title>pipeline-timing</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="310" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">输出握手与停顿</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g>
+            <rect x="128" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="155" y="86.5">E0</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g>
+            <path d="M 155 94 L 155 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g>
+            <rect x="206" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="233" y="86.5">E1</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g>
+            <path d="M 233 94 L 233 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <rect x="284" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="311" y="86.5">E2</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g>
+            <path d="M 311 94 L 311 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <rect x="362" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="389" y="86.5">E3</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <path d="M 389 94 L 389 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <rect x="440" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="467" y="86.5">E4</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="13">
+          <g>
+            <path d="M 467 94 L 467 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="14">
+          <g>
+            <rect x="518" y="67" width="54" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="545" y="86.5">E5</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="15">
+          <g>
+            <path d="M 545 94 L 545 229" fill="none" stroke="#9db7c3" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="6 6" />
+          </g>
+        </g>
+        <g data-cell-id="16">
+          <g>
+            <rect x="11" y="103" width="137" height="24" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="13.0" y="115.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#35516a">
+                <tspan x="13.0" y="120.44">无阻塞 m_ready</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="17">
+          <g>
+            <rect x="11" y="147" width="137" height="24" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="13.0" y="159.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#35516a">
+                <tspan x="13.0" y="164.44">停顿 m_ready</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="18">
+          <g>
+            <rect x="11" y="191" width="137" height="24" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="13.0" y="203.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" fill="#35516a">
+                <tspan x="13.0" y="208.44">停顿方案 m_valid</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="19">
+          <g>
+            <path d="M 143 106 L 221 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="20">
+          <g>
+            <path d="M 221 106 L 299 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="21">
+          <g>
+            <path d="M 299 106 L 377 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="22">
+          <g>
+            <path d="M 377 106 L 455 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="23">
+          <g>
+            <path d="M 455 106 L 533 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="24">
+          <g>
+            <path d="M 533 106 L 611 106" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="25">
+          <g>
+            <path d="M 143 150 L 221 150" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="26">
+          <g>
+            <path d="M 221 150 L 299 150" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="27">
+          <g>
+            <path d="M 299 150 L 377 150" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="28">
+          <g>
+            <path d="M 377 150 L 377 168" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="29">
+          <g>
+            <path d="M 377 168 L 455 168" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="30">
+          <g>
+            <path d="M 455 168 L 533 168" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="31">
+          <g>
+            <path d="M 533 168 L 533 150" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="32">
+          <g>
+            <path d="M 533 150 L 611 150" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="33">
+          <g>
+            <path d="M 143 212 L 221 212" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="34">
+          <g>
+            <path d="M 221 212 L 299 212" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="35">
+          <g>
+            <path d="M 299 212 L 377 212" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="36">
+          <g>
+            <path d="M 377 212 L 377 194" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="37">
+          <g>
+            <path d="M 377 194 L 455 194" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="38">
+          <g>
+            <path d="M 455 194 L 533 194" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="39">
+          <g>
+            <path d="M 533 194 L 611 194" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="40">
+          <g>
+            <rect x="16" y="234" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="249.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="255.46">A 在 E2 沿后可见。无阻塞：E3 采走 A。</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="41">
+          <g>
+            <rect x="16" y="272" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="287.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="293.46">停顿：E3、E4 保持 A；E5 才握手采走。</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

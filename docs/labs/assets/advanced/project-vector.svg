@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="273px" viewBox="0 0 647 273">
+  <title>project-vector</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="266" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">向量运算：长度、地址和结果索引</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g transform="translate(0.5,0.5)">
+            <rect x="17" y="62" width="202" height="56" rx="8.4" ry="8.4" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="118.0" y="90.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="118.0" y="96.8">控制 / 地址生成</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="18" y="157" width="171" height="62" rx="9.3" ry="9.3" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="103.5" y="188.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="103.5" y="194.8">输入 RAM A / B</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g transform="translate(0.5,0.5)">
+            <rect x="234" y="153" width="170" height="68" rx="10.2" ry="10.2" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="319.0" y="187.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="319.0" y="181.8">逐项运算</tspan>
+                <tspan x="319.0" y="205.8">或点积累加</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g transform="translate(0.5,0.5)">
+            <rect x="449" y="153" width="174" height="68" rx="10.2" ry="10.2" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="536.0" y="187.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="536.0" y="181.8">输出 RAM</tspan>
+                <tspan x="536.0" y="205.8">40 bit / 字</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <path d="M 103 118 L 103 146.76" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 103 154.76 L 99 146.76 L 107 146.76 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g>
+            <path d="M 189 186 L 223.76 186" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 231.76 186 L 223.76 190 L 223.76 182 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <path d="M 404 186 L 438.76 186" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 446.76 186 L 438.76 190 L 438.76 182 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <rect x="207" y="115" width="411" height="28" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="412.5" y="137">控制推进 + 有效位、输出索引对齐</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <rect x="16" y="230" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="245.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="251.46">最后结果写入输出 RAM 后，才标记完成。</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="292px" viewBox="0 0 647 292">
+  <title>cdc-handshake</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="285" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">多位数据只在稳定窗口捕获</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g transform="translate(0.5,0.5)">
+            <rect x="16" y="64" width="217" height="73" rx="10.95" ry="10.95" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="124.5" y="101.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="124.5" y="95.8">源域</tspan>
+                <tspan x="124.5" y="119.8">锁存数据 / 翻转 req</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="409" y="64" width="217" height="73" rx="10.95" ry="10.95" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="517.5" y="101.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="517.5" y="95.8">目标域</tspan>
+                <tspan x="517.5" y="119.8">捕获数据 / 回传 ack</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g>
+            <path d="M 233 91 L 398.76 91" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 406.76 91 L 398.76 95 L 398.76 87 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g>
+            <rect x="233" y="61" width="176" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="321" y="80.5">req → 双级同步</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <path d="M 409 124 L 243.24 124" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 235.24 124 L 243.24 120 L 243.24 128 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g>
+            <rect x="233" y="132" width="176" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="321" y="151.5">ack ← 双级同步</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <rect x="16" y="173" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="188.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="194.46">时间 →</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <path d="M 38 224 L 600.76 224" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 608.76 224 L 600.76 228 L 600.76 220 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <path d="M 98 215 L 467 215" fill="none" stroke="#1f687b" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="13">
+          <g>
+            <rect x="59" y="234" width="78" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="98" y="253.5">锁存</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="14">
+          <g>
+            <rect x="237" y="234" width="120" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="297" y="253.5">目标捕获</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="15">
+          <g>
+            <rect x="411" y="234" width="115" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="468.5" y="253.5">确认返回</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="16">
+          <g>
+            <rect x="119" y="184" width="384" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="311" y="203.5">整组数据保持不变，不逐 bit 同步</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

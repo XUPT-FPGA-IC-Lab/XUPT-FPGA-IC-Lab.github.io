@@ -24,21 +24,22 @@
   --vp-code-bg: #eaf1f1;
   --vp-code-color: #0a5c57;
 
-  --vp-button-brand-text: var(--lab-on-accent);
-  --vp-button-brand-bg: var(--lab-accent);
-  --vp-button-brand-hover-text: var(--lab-on-accent);
-  --vp-button-brand-hover-bg: var(--lab-accent-hover);
-  --vp-button-brand-active-text: var(--lab-on-accent);
-  --vp-button-brand-active-bg: #04443f;
+  --vp-button-brand-text: #10201f;
+  --vp-button-brand-bg: #45c4b6;
+  --vp-button-brand-hover-text: #10201f;
+  --vp-button-brand-hover-bg: #63d3c7;
+  --vp-button-brand-active-text: #10201f;
+  --vp-button-brand-active-bg: #2bb3a5;
 
-  --vp-button-alt-border: #8796a3;
-  --vp-button-alt-text: var(--lab-ink);
-  --vp-button-alt-bg: transparent;
-  --vp-button-alt-hover-border: var(--lab-ink);
-  --vp-button-alt-hover-text: var(--lab-ink);
-  --vp-button-alt-hover-bg: var(--lab-panel);
-  --vp-button-alt-active-text: var(--lab-ink);
-  --vp-button-alt-active-bg: #e7eeee;
+  --vp-button-alt-border: transparent;
+  --vp-button-alt-text: #ffffff;
+  --vp-button-alt-bg: var(--lab-ink);
+  --vp-button-alt-hover-border: transparent;
+  --vp-button-alt-hover-text: #ffffff;
+  --vp-button-alt-hover-bg: #24384d;
+  --vp-button-alt-active-border: transparent;
+  --vp-button-alt-active-text: #ffffff;
+  --vp-button-alt-active-bg: #132231;
 
   --vp-home-hero-name-color: var(--lab-ink);
   --vp-home-hero-name-background: transparent;
@@ -63,21 +64,22 @@
   --vp-code-bg: #2a3238;
   --vp-code-color: #a9eae2;
 
-  --vp-button-brand-text: var(--lab-on-accent);
-  --vp-button-brand-bg: var(--lab-accent);
-  --vp-button-brand-hover-text: var(--lab-on-accent);
-  --vp-button-brand-hover-bg: var(--lab-accent-hover);
-  --vp-button-brand-active-text: var(--lab-on-accent);
-  --vp-button-brand-active-bg: #c0f2ec;
+  --vp-button-brand-text: #10201f;
+  --vp-button-brand-bg: #9de8de;
+  --vp-button-brand-hover-text: #10201f;
+  --vp-button-brand-hover-bg: #b8f2ec;
+  --vp-button-brand-active-text: #10201f;
+  --vp-button-brand-active-bg: #7fd9ce;
 
-  --vp-button-alt-border: #5d6c78;
-  --vp-button-alt-text: var(--lab-ink);
-  --vp-button-alt-bg: transparent;
-  --vp-button-alt-hover-border: var(--lab-ink);
-  --vp-button-alt-hover-text: var(--lab-ink);
-  --vp-button-alt-hover-bg: var(--lab-panel);
-  --vp-button-alt-active-text: var(--lab-ink);
-  --vp-button-alt-active-bg: #2a323a;
+  --vp-button-alt-border: transparent;
+  --vp-button-alt-text: #eef3f8;
+  --vp-button-alt-bg: #3a4754;
+  --vp-button-alt-hover-border: transparent;
+  --vp-button-alt-hover-text: #eef3f8;
+  --vp-button-alt-hover-bg: #465666;
+  --vp-button-alt-active-border: transparent;
+  --vp-button-alt-active-text: #eef3f8;
+  --vp-button-alt-active-bg: #2f3a45;
 }
 
 /* 按钮统一为圆角矩形，使用实心强调色主按钮 + 描边次按钮。 */

@@ -90,3 +90,5 @@ addr = (y_pos - y_offset) * IMAGE_WIDTH + (x_pos - x_offset)
 ## 参考资料
 
 - [野火 FPGA VGA 显示器驱动设计与验证](https://doc.embedfire.com/fpga/altera/ep4ce10_pro/zh/latest/code/vga.html)
+
+有了显示时序和图像读取基础，可继续学习[进阶综合课设中的视频图像处理](./advanced-project#选题-c-视频图像处理系统)。

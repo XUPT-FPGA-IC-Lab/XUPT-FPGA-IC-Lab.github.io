@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="325px" viewBox="0 0 647 325">
+  <title>pipeline-structure</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="318" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">同一运算，两种时序结构</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g>
+            <rect x="16" y="48" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="63.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="69.46000000000001">单级：三个运算层串进一条组合路径</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="17" y="86" width="135" height="52" rx="7.8" ry="7.8" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="84.5" y="112.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="84.5" y="118.8">a+b / c+d</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g transform="translate(0.5,0.5)">
+            <rect x="182" y="86" width="87" height="52" rx="7.8" ry="7.8" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="225.5" y="112.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="225.5" y="118.8">相乘</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g transform="translate(0.5,0.5)">
+            <rect x="300" y="86" width="87" height="52" rx="7.8" ry="7.8" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="343.5" y="112.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="343.5" y="118.8">+ e</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g transform="translate(0.5,0.5)">
+            <rect x="420" y="81" width="183" height="63" rx="9.45" ry="9.45" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="511.5" y="113.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="511.5" y="107.8">输出寄存器</tspan>
+                <tspan x="511.5" y="131.8">y、valid</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g>
+            <path d="M 152 112 L 171.76 112" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 179.76 112 L 171.76 116 L 171.76 108 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <path d="M 269 112 L 289.76 112" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 297.76 112 L 289.76 116 L 289.76 108 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <path d="M 387 112 L 409.76 112" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 417.76 112 L 409.76 116 L 409.76 108 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <rect x="16" y="157" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="172.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="178.46">三级：每个暖色框都是上升沿寄存边界</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="13">
+          <g transform="translate(0.5,0.5)">
+            <rect x="17" y="199" width="175" height="68" rx="10.2" ry="10.2" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="104.5" y="233.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="104.5" y="227.8">S1 | 两路和</tspan>
+                <tspan x="104.5" y="251.8">e₁、valid₁</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="14">
+          <g transform="translate(0.5,0.5)">
+            <rect x="230" y="199" width="175" height="68" rx="10.2" ry="10.2" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="317.5" y="233.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="317.5" y="227.8">S2 | 乘积</tspan>
+                <tspan x="317.5" y="251.8">e₂、valid₂</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="15">
+          <g transform="translate(0.5,0.5)">
+            <rect x="443" y="199" width="175" height="68" rx="10.2" ry="10.2" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="530.5" y="233.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="530.5" y="227.8">S3 | 最终和</tspan>
+                <tspan x="530.5" y="251.8">y、valid₃</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="16">
+          <g>
+            <path d="M 192 233 L 219.76 233" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 227.76 233 L 219.76 237 L 219.76 229 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="17">
+          <g>
+            <path d="M 405 233 L 432.76 233" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 440.76 233 L 432.76 237 L 432.76 229 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="18">
+          <g>
+            <rect x="16" y="277" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="292.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="298.46">同一笔 e 与 valid 跟随中间结果，不从新输入取值。</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

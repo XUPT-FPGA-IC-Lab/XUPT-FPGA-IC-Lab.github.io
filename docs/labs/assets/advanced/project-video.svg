@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="284px" viewBox="0 0 647 284">
+  <title>project-video</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="277" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">像素走数据路，行场信号走对齐路</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g transform="translate(0.5,0.5)">
+            <rect x="18" y="61" width="157" height="48" rx="7.2" ry="7.2" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="96.5" y="85.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="96.5" y="91.8">VGA 坐标</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="234" y="61" width="170" height="48" rx="7.2" ry="7.2" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="319.0" y="85.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="319.0" y="91.8">ROM / RAM</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g transform="translate(0.5,0.5)">
+            <rect x="459" y="61" width="159" height="48" rx="7.2" ry="7.2" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="538.5" y="85.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="538.5" y="91.8">像素处理</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g>
+            <path d="M 175 85 L 223.76 85" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 231.76 85 L 223.76 89 L 223.76 81 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <path d="M 404 85 L 448.76 85" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 456.76 85 L 448.76 89 L 448.76 81 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g transform="translate(0.5,0.5)">
+            <rect x="18" y="152" width="175" height="53" rx="7.95" ry="7.95" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="105.5" y="179.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="105.5" y="185.8">valid / 行场 / 消隐</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g transform="translate(0.5,0.5)">
+            <rect x="234" y="152" width="177" height="53" rx="7.95" ry="7.95" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="322.5" y="179.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="322.5" y="185.8">读延迟 + 处理延迟</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g transform="translate(0.5,0.5)">
+            <rect x="459" y="152" width="159" height="53" rx="7.95" ry="7.95" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="538.5" y="179.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="538.5" y="185.8">显示端</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <path d="M 193 179 L 223.76 179" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 231.76 179 L 223.76 183 L 223.76 175 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="13">
+          <g>
+            <path d="M 411 179 L 448.76 179" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 456.76 179 L 448.76 183 L 448.76 175 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="14">
+          <g>
+            <path d="M 538 109 L 538 141.76" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 538 149.76 L 534 141.76 L 542 141.76 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="15">
+          <g>
+            <rect x="16" y="225" width="612" height="30" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="240.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19.0" fill="#35516a">
+                <tspan x="18.0" y="246.46">拓展：两条历史行 + 当前行 → 3×3 窗口 → 梯度。</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

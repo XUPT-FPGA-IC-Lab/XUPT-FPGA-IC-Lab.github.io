@@ -17,8 +17,9 @@
 <ol class="lab-stage-map" aria-label="实验阶段">
   <li><a href="#rtl-基础设计"><span>01</span><strong>RTL 基础设计</strong><small>基础电路、流水灯、数码管与按键</small></a></li>
   <li><a href="#基础综合实践"><span>02</span><strong>基础综合实践</strong><small>复用按键、数码管和状态机完成小课设</small></a></li>
-  <li><a href="#数字系统进阶"><span>03</span><strong>数字系统进阶</strong><small>UART、模块间握手、同步 FIFO 与 AXI4-Lite</small></a></li>
+  <li><a href="#数字系统进阶"><span>03</span><strong>数字系统进阶</strong><small>通信接口、流水线、存储与跨时钟域</small></a></li>
   <li><a href="#fpga-专项实践"><span>04</span><strong>FPGA 专项实践</strong><small>VGA 显示时序、像素生成与存储</small></a></li>
+  <li><a href="#进阶综合实践"><span>05</span><strong>进阶综合实践</strong><small>从模块复用走向系统集成</small></a></li>
 </ol>
 
 <span id="基础训练"></span>
@@ -52,12 +53,25 @@
 | [模块间握手与数据传输](./valid-ready) | Valid-Ready、反压与单级数据缓冲 |
 | [同步 FIFO 设计](./sync-fifo) | 顺序缓存、指针与空满，基于现有框架补全 RTL |
 | [AXI4-Lite 总线设计](./axi-lite) | 五通道握手、寄存器读写，基于现有框架补全 RTL |
+| [流水线设计与性能分析](./pipeline) | 全精度运算、固定延迟、反压与吞吐分析 |
+| [存储器与数据访问](./memory) | 同步 RAM、端口冲突、推断与数据搬运 |
+| [跨时钟域设计](./cdc) | 电平、事件、多位数据交接与异步 FIFO |
+
+流水线需要 Valid-Ready 知识，不要求先学 AXI；存储器有自己的学习路线，可与总线或流水线并行。CDC 的异步 FIFO 部分建议先学同步 FIFO 与存储器，单比特同步可以从已学的按键同步接着读。
 
 ## FPGA 专项实践
 
 | 任务 | 主要内容 |
 | --- | --- |
 | [VGA 图像显示实验](./vga) | VGA 彩条、时钟与 ROM/RAM IP、字符或图片显示 |
+
+## 进阶综合实践
+
+结合已经掌握的模块选择合适的方向；各选题在正文列出对应前置任务，不要求先完成所有进阶任务。
+
+| 任务 | 主要内容 |
+| --- | --- |
+| [进阶综合课设](./advanced-project) | AXI4-Lite UART 控制器、向量运算加速器或视频图像处理系统 |
 
 <span id="开发工具学习"></span>
 

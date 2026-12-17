@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="266px" viewBox="0 0 647 266">
+  <title>memory-copy</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="259" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">从源 RAM 搬到目标 RAM</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g transform="translate(0.5,0.5)">
+            <rect x="15" y="84" width="158" height="65" rx="9.75" ry="9.75" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="94.0" y="117.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="94.0" y="111.8">源 RAM</tspan>
+                <tspan x="94.0" y="135.8">256 × 32</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="226" y="84" width="190" height="65" rx="9.75" ry="9.75" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="321.0" y="117.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="321.0" y="111.8">读数据缓冲</tspan>
+                <tspan x="321.0" y="135.8">配对目标地址</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g transform="translate(0.5,0.5)">
+            <rect x="469" y="84" width="158" height="65" rx="9.75" ry="9.75" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="548.0" y="117.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="548.0" y="111.8">目标 RAM</tspan>
+                <tspan x="548.0" y="135.8">256 × 32</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g>
+            <path d="M 173 115 L 215.76 115" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 223.76 115 L 215.76 119 L 215.76 111 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <path d="M 416 115 L 458.76 115" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 466.76 115 L 458.76 119 L 458.76 111 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g transform="translate(0.5,0.5)">
+            <rect x="77" y="180" width="489" height="56" rx="8.4" ry="8.4" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="321.5" y="208.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="321.5" y="214.8">控制：发起读 → 等读数据 → 发起写 → 计完成</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <path d="M 97 180 L 97 161.24" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 97 153.24 L 101 161.24 L 93 161.24 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <path d="M 547 180 L 547 161.24" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 547 153.24 L 551 161.24 L 543 161.24 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="647px" height="280px" viewBox="0 0 647 280">
+  <title>cdc-fifo</title>
+  <defs />
+  <g>
+    <g data-cell-id="0">
+      <g data-cell-id="1">
+        <g data-cell-id="2">
+          <g>
+            <rect x="2" y="2" width="640" height="273" fill="#fbfdfe" stroke="none" />
+          </g>
+        </g>
+        <g data-cell-id="3">
+          <g>
+            <rect x="16" y="12" width="612" height="36" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g>
+              <text x="18.0" y="30.0" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25.0" fill="#112d46" font-weight="bold">
+                <tspan x="18.0" y="38.5">异步 FIFO：数据与跨域指针分开</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="4">
+          <g transform="translate(0.5,0.5)">
+            <rect x="20" y="72" width="143" height="64" rx="9.6" ry="9.6" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="91.5" y="104.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="91.5" y="98.8">写域</tspan>
+                <tspan x="91.5" y="122.8">本地满判断</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="5">
+          <g transform="translate(0.5,0.5)">
+            <rect x="245" y="72" width="155" height="64" rx="9.6" ry="9.6" fill="#e8f3f5" stroke="#50808e" />
+          </g>
+          <g>
+            <g>
+              <text x="322.5" y="104.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#153144">
+                <tspan x="322.5" y="98.8">双时钟 RAM</tspan>
+                <tspan x="322.5" y="122.8">32 bit × 8</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="6">
+          <g transform="translate(0.5,0.5)">
+            <rect x="482" y="72" width="143" height="64" rx="9.6" ry="9.6" fill="#fff1d7" stroke="#a57230" />
+          </g>
+          <g>
+            <g>
+              <text x="553.5" y="104.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="20.0" fill="#3d301d">
+                <tspan x="553.5" y="98.8">读域</tspan>
+                <tspan x="553.5" y="122.8">本地空判断</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="7">
+          <g>
+            <path d="M 163 103 L 234.76 103" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 242.76 103 L 234.76 107 L 234.76 99 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="8">
+          <g>
+            <path d="M 400 103 L 471.76 103" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 479.76 103 L 471.76 107 L 471.76 99 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="9">
+          <g>
+            <rect x="145" y="158" width="355" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="322.5" y="177.5">写 Gray 指针 → 读域同步</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="10">
+          <g>
+            <path d="M 57 190 L 573.76 190" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 581.76 190 L 573.76 194 L 573.76 186 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+        <g data-cell-id="11">
+          <g>
+            <rect x="145" y="207" width="355" height="23" fill="none" stroke="none" />
+          </g>
+          <g>
+            <g fill="#244257" font-family="sans-serif" text-anchor="middle" font-size="18px">
+              <text x="322.5" y="226.5">读 Gray 指针 ← 写域同步</text>
+            </g>
+          </g>
+        </g>
+        <g data-cell-id="12">
+          <g>
+            <path d="M 584 241 L 67.24 241" fill="none" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+            <path d="M 59.24 241 L 67.24 237 L 67.24 245 Z" fill="#44677c" stroke="#44677c" stroke-width="2" stroke-miterlimit="10" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

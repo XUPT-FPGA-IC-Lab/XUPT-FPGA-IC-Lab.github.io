@@ -1,19 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title desc">
   <title id="title">与非门逻辑示意图</title>
   <desc id="desc">输入 A、B 接入一个与非门，经反相圆圈后输出 Y。</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#33414f" stroke-width="4">
-      <path d="M 90,145 H 280 M 90,235 H 280"/>
-      <path d="M 280,90 H 380 A 100,100 0 0 1 380,290 H 280 Z"/>
-    </g>
-    <g stroke="#08766f" stroke-width="4">
-      <circle cx="492" cy="190" r="12"/>
-      <path d="M 504,190 H 690"/>
-    </g>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#192d40" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- 低对比度坐标网格 -->
+  <rect x="0" y="0" width="760" height="380" fill="url(#grid)"/>
+
+  <!-- 输入信号线 -->
+  <g fill="none" stroke="#192d40" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90,145 H280 M90,235 H280"/>
   </g>
-  <g fill="#33414f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" text-anchor="end">
-    <text x="68" y="152">A</text>
-    <text x="68" y="242">B</text>
+
+  <!-- 与非门主体 -->
+  <path d="M280,90 H380 A100,100 0 0 1 380,290 H280 Z" fill="none" stroke="#d49a20" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="493" cy="190" r="13" fill="none" stroke="#d49a20" stroke-width="3.5"/>
+
+  <!-- 输出信号线 -->
+  <path d="M506,190 H680" fill="none" stroke="#d49a20" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- 连接节点 -->
+  <g fill="#192d40">
+    <circle cx="90" cy="145" r="4"/>
+    <circle cx="90" cy="235" r="4"/>
+    <circle cx="280" cy="145" r="3.5"/>
+    <circle cx="280" cy="235" r="3.5"/>
   </g>
-  <text x="706" y="197" fill="#08766f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22">Y</text>
+  <g fill="#d49a20">
+    <circle cx="620" cy="190" r="4"/>
+    <circle cx="680" cy="190" r="4"/>
+  </g>
+
+  <!-- 信号标注 -->
+  <g fill="#192d40" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22">
+    <text x="72" y="152" text-anchor="end">A</text>
+    <text x="72" y="242" text-anchor="end">B</text>
+    <text x="696" y="197">Y</text>
+  </g>
+  <text x="380" y="330" text-anchor="middle" fill="#64748b" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">NAND</text>
 </svg>

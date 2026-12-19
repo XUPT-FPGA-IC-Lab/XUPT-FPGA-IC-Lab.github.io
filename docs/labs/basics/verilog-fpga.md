@@ -14,17 +14,17 @@
 
 ## **参考资源**
 
-在此列出一些文档和教程，建议按照文档的内容跟练：
+在此列出一些文档和教程，建议按照文档的内容跟练，任选其一即可：
 
-[\[野火\]FPGA Verilog开发实战指南——基于Altera EP4CE10 征途Mini开发板 文档](https://doc.embedfire.com/fpga/altera/ep4ce10_mini/zh/latest/fpga/First_knowledge_FPGA.html)
+[\[野火\]FPGA Verilog开发实战指南——基于Altera EP4CE10 征途Mini开发板 文档](https://doc.embedfire.com/fpga/altera/ep4ce10_mini/zh/latest/fpga/First_knowledge_FPGA.html),推荐阅读学习"基础入门篇"的1到11章；
 
 群文件“\[正点原子\]达芬奇之FPGA开发指南V2\.2\.pdf”
 
 [【Verilog语法—HDLbits练习basics部分】](https://www.bilibili.com/video/BV1o7rrBjEvL/?share_source=copy_web&vd_source=6af02bd62e87634024ca82f448bec047)
 
-[【【零基础轻松学习FPGA】小梅哥Xilinx FPGA基础入门到项目应用培训教程】 ](https://www.bilibili.com/video/BV1va411c7Dz/?share_source=copy_web&vd_source=6af02bd62e87634024ca82f448bec047)
+[【【零基础轻松学习FPGA】小梅哥Xilinx FPGA基础入门到项目应用培训教程】 ](https://www.bilibili.com/video/BV1va411c7Dz/?share_source=copy_web&vd_source=6af02bd62e87634024ca82f448bec047)，学到10章节即可；
 
-[【【野火】FPGA系列教学视频，真正的手把手教学，“波形图”教学法，现场画波形图写代码，硬件基于野火FPGA EP4CE10征途系列开发板，已完结】](https://www.bilibili.com/video/BV17z411i7er/?share_source=copy_web&vd_source=6af02bd62e87634024ca82f448bec047)
+[【【野火】FPGA系列教学视频，真正的手把手教学，“波形图”教学法，现场画波形图写代码，硬件基于野火FPGA EP4CE10征途系列开发板，已完结】](https://www.bilibili.com/video/BV17z411i7er/?share_source=copy_web&vd_source=6af02bd62e87634024ca82f448bec047)，学到第13讲即可。
 
 ## 学习资料的选择
 

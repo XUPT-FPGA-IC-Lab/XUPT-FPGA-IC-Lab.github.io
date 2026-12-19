@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: "FPGA & IC 创新实验室"
+  name: '<span class="hero-en">FPGA &amp; IC</span><span class="hero-zh">创新实验室</span>'
   text: "西安邮电大学"
   tagline: "数字系统设计与实践"
   image:
@@ -10,12 +10,12 @@ hero:
     dark: /nand-gate-dark.svg
     alt: "与非门逻辑示意图：输入 A、B 经与非门输出 Y"
   actions:
-    - theme: alt
-      text: 了解实验室
-      link: /about/
     - theme: brand
       text: 开始学习
       link: /labs/
+    - theme: alt
+      text: 了解实验室
+      link: /about/
 
 features:
   - title: 零基础学习

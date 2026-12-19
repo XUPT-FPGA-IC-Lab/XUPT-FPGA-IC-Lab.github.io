@@ -10,7 +10,7 @@
         <path d="M3,14 H14 M3,26 H14" />
         <path d="M14,9 H19 A11,11 0 0 1 19,31 H14 Z" />
       </g>
-      <g stroke="var(--vp-c-brand-1)" stroke-width="2.6">
+      <g stroke="var(--lab-warm)" stroke-width="2.6">
         <circle cx="33.5" cy="20" r="3" />
         <path d="M36.5,20 H39" />
       </g>
